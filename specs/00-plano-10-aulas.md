@@ -44,3 +44,13 @@ Specs individuais: `specs/aula-XX.md`. Pesquisas: `pesquisa-aulas-pwb/aula-XX/`.
 | 10 | **Projeto final**: MVC (config.py, main.py, view.py) e publicação |
 
 Regras: código COMPLETO, aparecendo digitado passo a passo, com explicação fácil; nada de lista em memória para CRUD.
+
+## Revisão 2 (API separada por operação — pedido da prof.ª)
+| Aula | Tema |
+|---|---|
+| 09 | API: introdução (web service, REST, JSON) + GET /livros |
+| 10 | API: POST /livros (request.get_json, 201/400) |
+| 11 | API: PUT /livros/<id> (404) |
+| 12 | API: DELETE /livros/<id> + CRUD da API completo |
+| 13 | MVC + projeto final |
+Cada aula: código completo digitado (main.py acumulando), comparação site × API, jogo do status, Postman simulado com a tabela LIVROS.
