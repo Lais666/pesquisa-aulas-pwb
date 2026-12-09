@@ -54,3 +54,12 @@ Regras: código COMPLETO, aparecendo digitado passo a passo, com explicação f�
 | 12 | API: DELETE /livros/<id> + CRUD da API completo |
 | 13 | MVC + projeto final |
 Cada aula: código completo digitado (main.py acumulando), comparação site × API, jogo do status, Postman simulado com a tabela LIVROS.
+
+## Revisão 3 (MVC antes do POST — pedido da prof.ª)
+| Aula | Tema |
+|---|---|
+| 09 | API: introdução + GET |
+| 10 | MVC: config.py, main.py, models.py (só funções, sem classes/POO), view.py |
+| 11 | API: POST (no view.py) |
+| 12 | API: PUT (no view.py) |
+| 13 | API: DELETE + CRUD da API + projeto final + publicar no GitHub |
