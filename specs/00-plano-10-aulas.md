@@ -31,3 +31,16 @@ Recursos do DEV CODE usados: Projeto Python / Projeto em branco + terminal (`pip
 6. Quiz final / revisão + encerramento
 
 Specs individuais: `specs/aula-XX.md`. Pesquisas: `pesquisa-aulas-pwb/aula-XX/`.
+
+## Revisão (pedido da prof.ª): uma aula por operação do CRUD, com banco Firebird + HTML/CSS, igual às aulas dela no Gamma
+
+| Aula | Tema |
+|---|---|
+| 05 | **Read**: tabela LIVRO, fdb.connect, rota `/` com SELECT/fetchall, templates/livros.html (Jinja for), static/styles.css |
+| 06 | **Create**: /novo + novo.html (form), /criar com request.form, INSERT, commit, flash, redirect, SECRET_KEY |
+| 07 | **Update**: /editar/<id> GET+POST, editar.html com value preenchido, UPDATE, link Editar |
+| 08 | **Delete**: /deletar/<id> POST, try/except/rollback/finally, botão Deletar no livros.html |
+| 09 | **API JSON**: o mesmo CRUD com jsonify + Postman (deck antigo da aula 05 guardado em slides/aula-09-pwb) |
+| 10 | **Projeto final**: MVC (config.py, main.py, view.py) e publicação |
+
+Regras: código COMPLETO, aparecendo digitado passo a passo, com explicação fácil; nada de lista em memória para CRUD.
