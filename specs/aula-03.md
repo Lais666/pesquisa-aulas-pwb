@@ -1,0 +1,6 @@
+# Spec — Aula 03: HTTP de verdade
+**Itens do plano:** 3.1 Definição · 3.2 Métodos (GET, POST, PUT, DELETE, PATCH, OPTIONS) · 3.3 Query e Body parameters · 3.4 Cabeçalhos (Host, Accept, User-Agent, Request Method, Accept-Language, Content-Type, application/json, Authorization) · 3.5 Media types · 3.6 Códigos de status (1XX–5XX).
+**Objetivo:** o aluno lê e monta uma requisição HTTP, escolhe o método certo, entende status e testa APIs públicas no Cliente de API do DEV CODE.
+**Metáfora:** Correio — carta (requisição), envelope (cabeçalhos), conteúdo (body), endereço com observações (URL + query), carimbo de resposta (status).
+## Roteiro
+1. Capa "Correio da web" · 2. Revisão (quiz) · 3. Roteiro · 4. HTTP = idioma combinado · 5. Anatomia da carta (clicável) · 6. Métodos = verbos (cartas GET/POST/PUT/PATCH/DELETE/OPTIONS) · 7. Jogo: qual método? · 8. Query × Body (montador de URL interativo) · 9. Impacto · 10. Cabeçalhos (envelope) · 11. Media types · 12. Quiz · 13. Status por famílias (semáforo 1xx–5xx) · 14. Roleta de status (clique e descubra) · 15. Quiz status · 16. Simulador de requisição (método + URL → resposta) · 17. Mão na massa: Cliente de API do DEV CODE com API pública · 18. Quiz final · 19. Fim
